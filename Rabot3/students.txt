@@ -1,0 +1,41 @@
+10
+Ivanov
+Ivan
+Ivanovich
+3 4 5 3
+Petrov
+Peter
+Petrovich
+4 5 5 4 5
+Sidorov
+Sidor
+Sidorovich
+2 2 3
+Kuznetsova
+Anna
+Petrovna
+3 4 4 4
+Morozov
+Dmitry
+Alekseevich
+3 3 2 3
+Novikova
+Elena
+Igorevna
+4 5 5 5 5
+Belykh
+Nikolai
+Sergeevich
+2 3 3
+Smirnova
+Olga
+Vladimirovna
+3 4 5 5
+Orlov
+Vasily
+Pavlovich
+3 1 2 2
+Vasilyeva
+Maria
+Dmitrievna
+4 4 4 5 4
